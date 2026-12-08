@@ -1,5 +1,7 @@
 ### Jake Bexten
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=jacobbexten&theme=0)](https://git-wrapped.com/profiles/jacobbexten)
+
 #### 🌲 Software Engineer @ Idaho Forest Group
 
 Building software for the forest products industry.
